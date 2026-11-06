@@ -70,5 +70,9 @@ Then [**open a submission issue**](https://github.com/Jeevannyk/Jeevannyk/issues
 
 #### solvers
 <!-- CTF:START -->
-_No solvers yet. Be the first._
+| # | Solver | Solved (UTC) |
+|---|---|---|
+| 1 | [@Ravishashi07](https://github.com/Ravishashi07) | 2026-11-06 07:22 |
+
+_Total solves: 1_
 <!-- CTF:END -->
